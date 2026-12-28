@@ -1,31 +1,31 @@
 <img width="800" height="300" alt="banner" src="https://github.com/user-attachments/assets/c3db6da7-f8d7-4c32-bfb0-abd07b67c6e3" />
 
 
-## 👋 About Me
+## About Me
 
 I'm a Computer Engineering student at the Technological Institute of the Philippines - Manila, focused on **cybersecurity** and **DevOps**. I'm interested in securing networks and systems, and in how applications get built, deployed, and kept running.
 
-## 🚀 Projects
+## Projects
 
-### 🔐 Enterprise Network Design and Security
+### Enterprise Network Design and Security
 `Cisco Packet Tracer` · Sep – Oct 2025
 
 - Designed a simulated enterprise network with VLSM subnetting, routing, ACLs, and NAT overload.
 - Implemented network segmentation and a GRE over IPsec VPN to a remote headquarters.
 
-### 🏥 MDSystem (Backend Development)
+### MDSystem (Backend Development)
 `React` `Node.js` `GraphQL` `PostgreSQL` · Jan – Apr 2026
 
 - Contributed to a medical information platform with web and mobile support.
 - Covers medical records, appointments, medicine inventory, real-time chat, notifications, and documents.
 
-### 📚 [ReviewMeGen](https://github.com/Soley999/reviewmegen) (Full Stack Developer)
+### [ReviewMeGen](https://github.com/Soley999/reviewmegen) (Full Stack Developer)
 `React` `Vite` `Tailwind CSS` `Vercel` · Sep – Oct 2026 · **[Live demo](https://reviewmegen.vercel.app)**
 
 - Turns PDF, DOCX, and TXT lectures into reviewers, summaries, flashcards, and practice questions.
 - Includes reviewer management, in-app search, and PDF export.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Cybersecurity and Networking**
 
@@ -51,12 +51,6 @@ I'm a Computer Engineering student at the Technological Institute of the Philipp
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-## 📜 Training (Course Completion)
-
-- **Cisco Networking Academy:** CCNA (Introduction to Networks; Switching, Routing, and Wireless Essentials; Enterprise Networking, Security, and Automation), Cyber Threat Management, Endpoint Security, Introduction to Cybersecurity
-- **Blue Cape Security:** Digital Forensics and Incident Response Foundations and Techniques
-- **AWS:** Cloud Practitioner Essentials
 
 ## 📫 Connect
 
