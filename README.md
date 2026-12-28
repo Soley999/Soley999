@@ -7,12 +7,6 @@ I'm a Computer Engineering student at the Technological Institute of the Philipp
 
 ## Projects
 
-### Enterprise Network Design and Security
-`Cisco Packet Tracer` · Sep – Oct 2025
-
-- Designed a simulated enterprise network with VLSM subnetting, routing, ACLs, and NAT overload.
-- Implemented network segmentation and a GRE over IPsec VPN to a remote headquarters.
-
 ### MDSystem (Backend Development)
 `React` `Node.js` `GraphQL` `PostgreSQL` · Jan – Apr 2026
 
